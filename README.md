@@ -102,7 +102,8 @@ Muốn tự làm từ đầu: **Start new project**, dùng **Add Screen** để 
 
 *Nhập a = 2, b = -4, kết quả x = 2*
 
-<img width="576" height="1280" alt="image" src="https://github.com/user-attachments/assets/9e20d619-3870-4b73-b90c-d2665a6cf6cb" />
+<img width="576" height="1280" alt="image" src="https://github.com/user-attachments/assets/4175df14-39d2-40d3-ac7a-9a0941f6dbff" />
+
 
 
 *Màn hình thông tin tác giả*
